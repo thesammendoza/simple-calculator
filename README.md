@@ -8,7 +8,7 @@ A lightweight Python calculator that supports basic arithmetic.
 python calculator.py
 ```
 
-## Funtions
+## Functions
 
 - `add(a, b)` — returns the sum of a and b
 - `subtract(a, b)` — returns the difference
